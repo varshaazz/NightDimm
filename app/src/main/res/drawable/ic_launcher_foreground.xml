@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_launcher_foreground.xml
+    App launcher icon — a crescent moon representing nighttime.
+    Simple vector art that looks clean at all sizes.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer glow circle (subtle background ring) -->
+    <path
+        android:fillColor="#205B8DEF"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+
+    <!-- Crescent moon shape -->
+    <path
+        android:fillColor="#5B8DEF"
+        android:pathData="M54,20 C38.5,20 26,32.5 26,48 C26,63.5 38.5,76 54,76
+                          C46,76 40,70 40,62 C40,54 46,48 54,48
+                          C62,48 68,54 68,62 C68,70 62,76 54,76
+                          C69.5,76 82,63.5 82,48 C82,32.5 69.5,20 54,20 Z" />
+
+    <!-- Small star 1 -->
+    <path
+        android:fillColor="#E8E8F0"
+        android:pathData="M72,30 L73,33 L76,33 L74,35 L75,38 L72,36 L69,38 L70,35 L68,33 L71,33 Z" />
+
+    <!-- Small star 2 (smaller) -->
+    <path
+        android:fillColor="#8080A0"
+        android:pathData="M80,50 L80.8,52 L83,52 L81.5,53.5 L82,56 L80,54.5 L78,56 L78.5,53.5 L77,52 L79.2,52 Z" />
+
+</vector>

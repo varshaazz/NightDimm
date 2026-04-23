@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    themes.xml
+    Material Design 3 dark theme for NightDim.
+
+    We use a fully dark theme because:
+    1. The app is used at night — bright white UI would be jarring
+    2. Dark mode reduces eye strain in low-light environments
+    3. It reinforces the app's purpose visually
+
+    All color values reference colors.xml for easy future customization.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        Base application theme.
+        Inherits from Material3 DayNight — but since we always want dark, we
+        force dark mode in the Application class (or via uiMode in manifest).
+    -->
+    <style name="Theme.NightDim" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Primary brand color (used for FABs, checkboxes, etc.) -->
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorPrimaryVariant">@color/accent_blue</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/accent_orange</item>
+        <item name="colorSecondaryVariant">@color/accent_orange</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="colorSurface">@color/card_dark</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+
+        <!-- Error color -->
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status bar and navigation bar -->
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- Window background (what you see during Activity transitions) -->
+        <item name="android:windowBackground">@color/bg_dark</item>
+
+        <!-- Disable default action bar (we use MaterialToolbar instead) -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+        <!-- Shape appearances for Material components -->
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.NightDim.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.NightDim.Large</item>
+
+        <!-- Switch colors -->
+        <item name="switchStyle">@style/Widget.NightDim.Switch</item>
+    </style>
+
+    <!-- Splash screen theme (minimal, shown during cold start) -->
+    <style name="Theme.NightDim.Splash" parent="Theme.NightDim">
+        <item name="android:windowBackground">@color/bg_dark</item>
+    </style>
+
+    <!-- ===== TEXT APPEARANCES ===== -->
+
+    <style name="TextAppearance.NightDim.Toolbar" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.NightDim.CardTitle" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextAppearance.NightDim.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <!-- ===== SHAPE APPEARANCES ===== -->
+
+    <style name="ShapeAppearance.NightDim.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="ShapeAppearance.NightDim.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- ===== WIDGET STYLES ===== -->
+
+    <style name="Widget.NightDim.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="thumbTint">@color/switch_thumb_color</item>
+        <item name="trackTint">@color/switch_track_color</item>
+    </style>
+
+</resources>

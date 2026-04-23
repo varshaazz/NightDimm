@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    backup_rules.xml
+    Defines what gets backed up to Google Drive.
+    We include user preferences so settings survive reinstalls,
+    but exclude any runtime state.
+-->
+<full-backup-content>
+    <!-- Back up DataStore preferences (user's schedule and settings) -->
+    <include domain="file" path="datastore/" />
+
+    <!-- Don't back up cache or temp files -->
+    <exclude domain="cache" path="." />
+    <exclude domain="external-cache" path="." />
+</full-backup-content>

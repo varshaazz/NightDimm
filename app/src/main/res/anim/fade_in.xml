@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    fade_in.xml
+    Smooth fade-in animation used for page transitions in onboarding
+    and for showing/hiding cards on the home screen.
+    Duration: 300ms — fast enough to not feel sluggish, slow enough to be noticed.
+-->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="300"
+    android:fromAlpha="0.0"
+    android:interpolator="@android:anim/decelerate_interpolator"
+    android:toAlpha="1.0" />

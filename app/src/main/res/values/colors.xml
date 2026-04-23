@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    colors.xml
+    Dark theme color palette for NightDim.
+    Using deep dark backgrounds with blue accents — calming for nighttime use.
+-->
+<resources>
+    <!-- ===== BACKGROUND COLORS ===== -->
+    <!-- Main screen background: Very dark, near-black -->
+    <color name="bg_dark">#0F0F14</color>
+
+    <!-- Card/surface background: Slightly lighter than main bg -->
+    <color name="card_dark">#1A1A24</color>
+
+    <!-- Secondary surface: For nested elements -->
+    <color name="surface_dark">#252535</color>
+
+    <!-- ===== TEXT COLORS ===== -->
+    <!-- Primary text: Off-white (pure white is harsh at night) -->
+    <color name="text_primary">#E8E8F0</color>
+
+    <!-- Secondary/hint text: Muted gray -->
+    <color name="text_secondary">#8080A0</color>
+
+    <!-- ===== ACCENT COLORS ===== -->
+    <!-- Blue accent: Used for interactive elements, toggles, highlights -->
+    <color name="accent_blue">#5B8DEF</color>
+
+    <!-- Orange accent: Used for warnings, usage stats, override -->
+    <color name="accent_orange">#F5A623</color>
+
+    <!-- Green: Used for success states (permission granted, etc.) -->
+    <color name="accent_green">#4CAF50</color>
+
+    <!-- Error/danger: Used for reset button -->
+    <color name="error_red">#FF5252</color>
+
+    <!-- ===== UTILITY COLORS ===== -->
+    <!-- Divider lines between list items -->
+    <color name="divider_dark">#2A2A3A</color>
+
+    <!-- Ripple effect color for clickable items -->
+    <color name="ripple_dark">#1A5B8DEF</color>
+
+    <!-- ===== LEGACY REQUIRED COLORS ===== -->
+    <!-- These are referenced by Material theme but we override them -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
